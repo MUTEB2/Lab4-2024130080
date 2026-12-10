@@ -48,7 +48,7 @@ public class L2024130080_9_Test {
     @Test
     public void testExample1() {
         int[][] dislikes = {{1, 2}, {1, 3}, {2, 4}};
-        assertFalse(solution.possibleBipartition(4, dislikes));
+        assertTrue(solution.possibleBipartition(4, dislikes));
     }
 
     /**
