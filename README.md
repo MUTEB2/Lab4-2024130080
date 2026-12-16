@@ -9,3 +9,4 @@
 ```
 mvn test
 ```
+- Jenkins CI: poll dev every 3 minutes, run mvn test, then create PR to main automatically.
